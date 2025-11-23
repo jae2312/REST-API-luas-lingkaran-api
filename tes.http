@@ -1,0 +1,3 @@
+### Tes API Luas Lingkaran (POST Request)
+# Pastikan server Lumen Anda sedang berjalan di terminal lain!
+POST http://localhost:8000/hitung-luas-lingkaran?jari=10
